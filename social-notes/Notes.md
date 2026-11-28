@@ -202,3 +202,5 @@ W3Rooster reconstructs transaction paths during fork-based swaps to ensure no hi
 ___________________
 Hidden paths create hidden risks.
 ___________________
+W3Rooster runs multi-route simulations to confirm buy caps are enforced consistently whether the swap uses direct pairs or alternative hop routes involving WETH or stablecoins.
+___________________

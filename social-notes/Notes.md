@@ -204,3 +204,5 @@ Hidden paths create hidden risks.
 ___________________
 W3Rooster runs multi-route simulations to confirm buy caps are enforced consistently whether the swap uses direct pairs or alternative hop routes involving WETH or stablecoins.
 ___________________
+A cap must behave everywhere.
+___________________

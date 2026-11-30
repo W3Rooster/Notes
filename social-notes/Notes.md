@@ -206,3 +206,5 @@ W3Rooster runs multi-route simulations to confirm buy caps are enforced consiste
 ___________________
 A cap must behave everywhere.
 ___________________
+W3Rooster checks revert messages on low-liquidity swaps to ensure clarity in every failure path.
+___________________

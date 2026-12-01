@@ -208,3 +208,5 @@ A cap must behave everywhere.
 ___________________
 W3Rooster checks revert messages on low-liquidity swaps to ensure clarity in every failure path.
 ___________________
+Every deployment is first verified through ABI-level calls, ensuring routers, pairs, and fee logic operate correctly even without a frontend context.
+___________________

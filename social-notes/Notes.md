@@ -210,3 +210,5 @@ W3Rooster checks revert messages on low-liquidity swaps to ensure clarity in eve
 ___________________
 Every deployment is first verified through ABI-level calls, ensuring routers, pairs, and fee logic operate correctly even without a frontend context.
 ___________________
+W3Rooster simulates several scenarios to ensure consistent transfer logic across all AMM interactions.
+___________________

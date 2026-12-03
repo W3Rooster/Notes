@@ -212,3 +212,5 @@ Every deployment is first verified through ABI-level calls, ensuring routers, pa
 ___________________
 W3Rooster simulates several scenarios to ensure consistent transfer logic across all AMM interactions.
 ___________________
+Liquidity exits matter too.
+___________________

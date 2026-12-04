@@ -214,3 +214,5 @@ W3Rooster simulates several scenarios to ensure consistent transfer logic across
 ___________________
 Liquidity exits matter too.
 ___________________
+W3Rooster validates Safe governance transitions by replaying transactions through forked simulations, confirming no slippage occurs during owner handoff.
+___________________

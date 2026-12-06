@@ -218,3 +218,5 @@ W3Rooster validates Safe governance transitions by replaying transactions throug
 ___________________
 A smoke script exposes real behavior: liquidity recognition, router sync timing, block delays, tax handling, and cap enforcement. W3Rooster never skips this test because it reveals conditions simulations often miss.
 ___________________
+W3Rooster checks gas ceilings for all swap types to ensure no unexpected overconsumption breaks early trades.
+___________________

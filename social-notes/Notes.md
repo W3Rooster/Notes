@@ -220,3 +220,5 @@ A smoke script exposes real behavior: liquidity recognition, router sync timing,
 ___________________
 W3Rooster checks gas ceilings for all swap types to ensure no unexpected overconsumption breaks early trades.
 ___________________
+Precision prevents panic.
+___________________

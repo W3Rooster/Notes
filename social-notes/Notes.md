@@ -222,3 +222,5 @@ W3Rooster checks gas ceilings for all swap types to ensure no unexpected overcon
 ___________________
 Precision prevents panic.
 ___________________
+W3Rooster does not rely on default router deadlines. 
+___________________

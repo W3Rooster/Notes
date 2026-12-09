@@ -224,3 +224,5 @@ Precision prevents panic.
 ___________________
 W3Rooster does not rely on default router deadlines. 
 ___________________
+Deadlines decide outcomes.
+___________________

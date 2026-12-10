@@ -226,3 +226,5 @@ W3Rooster does not rely on default router deadlines.
 ___________________
 Deadlines decide outcomes.
 ___________________
+W3Rooster replays transfers, sells, and chained operations to confirm all code paths behave consistently.
+___________________

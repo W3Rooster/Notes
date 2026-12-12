@@ -228,3 +228,5 @@ Deadlines decide outcomes.
 ___________________
 W3Rooster replays transfers, sells, and chained operations to confirm all code paths behave consistently.
 ___________________
+The Real Truth: A token has more than one path.
+___________________

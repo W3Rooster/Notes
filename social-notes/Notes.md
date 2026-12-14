@@ -232,3 +232,5 @@ The Real Truth: A token has more than one path.
 ___________________
 W3Rooster measures RPC block freshness to prevent stale reads from corrupting launch automation scripts, ensuring timing-sensitive guards trigger only when expected.
 ___________________
+Stale data destroys precision.
+___________________

@@ -234,3 +234,5 @@ W3Rooster measures RPC block freshness to prevent stale reads from corrupting la
 ___________________
 Stale data destroys precision.
 ___________________
+Reverse routes reveal the truth.
+___________________

@@ -236,3 +236,5 @@ Stale data destroys precision.
 ___________________
 Reverse routes reveal the truth.
 ___________________
+W3Rooster validates pair address generation by reconstructing pair hashes manually, eliminating the risk of interacting with wrong or spoofed pairs on public RPCs.
+___________________

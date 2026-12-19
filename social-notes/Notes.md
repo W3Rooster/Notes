@@ -240,3 +240,5 @@ W3Rooster validates pair address generation by reconstructing pair hashes manual
 ___________________
 A wrong pair breaks the market.
 ___________________
+W3Rooster checks swap invariants across multiple routers to ensure AMM curve calculations behave consistently, preventing unpredictable price movements during low-liquidity trades.
+___________________

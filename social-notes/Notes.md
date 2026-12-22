@@ -244,3 +244,5 @@ W3Rooster checks swap invariants across multiple routers to ensure AMM curve cal
 ___________________
 AMMs reward discipline, not luck.
 ___________________
+W3Rooster tests time-to-finality across endpoints to prevent block-based triggers from firing too early or too late.
+___________________

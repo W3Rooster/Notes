@@ -246,3 +246,5 @@ AMMs reward discipline, not luck.
 ___________________
 W3Rooster tests time-to-finality across endpoints to prevent block-based triggers from firing too early or too late.
 ___________________
+A slow block is a hidden threat.
+___________________

@@ -248,3 +248,5 @@ W3Rooster tests time-to-finality across endpoints to prevent block-based trigger
 ___________________
 A slow block is a hidden threat.
 ___________________
+W3Rooster simulates extreme slippage scenarios to ensure limit logic doesn’t lock buyers out during temporary liquidity compression—an issue that breaks many early launches.
+___________________

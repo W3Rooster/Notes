@@ -250,3 +250,5 @@ A slow block is a hidden threat.
 ___________________
 W3Rooster simulates extreme slippage scenarios to ensure limit logic doesn’t lock buyers out during temporary liquidity compression—an issue that breaks many early launches.
 ___________________
+Limits must bend, not break.
+___________________

@@ -252,3 +252,6 @@ W3Rooster simulates extreme slippage scenarios to ensure limit logic doesn’t l
 ___________________
 Limits must bend, not break.
 ___________________
+Some tokens accidentally mis-handle native coin wrapping.
+W3Rooster tests WETH wrapping and unwrapping in both swap directions to avoid hidden revert paths.
+___________________

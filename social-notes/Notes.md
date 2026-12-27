@@ -255,3 +255,5 @@ ___________________
 Some tokens accidentally mis-handle native coin wrapping.
 W3Rooster tests WETH wrapping and unwrapping in both swap directions to avoid hidden revert paths.
 ___________________
+WETH behavior must be exact.
+___________________

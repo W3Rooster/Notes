@@ -257,3 +257,5 @@ W3Rooster tests WETH wrapping and unwrapping in both swap directions to avoid hi
 ___________________
 WETH behavior must be exact.
 ___________________
+W3Rooster validates the Safe ownership transfer by measuring latency between transaction broadcast and final confirmation to ensure no governance gap appears during the handoff.
+___________________

@@ -259,3 +259,5 @@ WETH behavior must be exact.
 ___________________
 W3Rooster validates the Safe ownership transfer by measuring latency between transaction broadcast and final confirmation to ensure no governance gap appears during the handoff.
 ___________________
+Ownership transition must be seamless.
+___________________

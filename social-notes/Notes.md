@@ -261,3 +261,5 @@ W3Rooster validates the Safe ownership transfer by measuring latency between tra
 ___________________
 Ownership transition must be seamless.
 ___________________
+W3Rooster does not assume that the first buy will execute normally. 
+___________________

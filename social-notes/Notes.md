@@ -263,3 +263,5 @@ Ownership transition must be seamless.
 ___________________
 W3Rooster does not assume that the first buy will execute normally. 
 ___________________
+W3Rooster validates everything: gas escalations, mempool broadcast timing, final block confirmation, and router recognition.
+___________________
